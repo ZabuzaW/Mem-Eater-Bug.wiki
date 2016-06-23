@@ -17,7 +17,7 @@
 * Interact with the process
 * Unhook from the process by using _unhookProcess()_
 
-For reading and writing process memory you need to know an address and its offsets to the base address. When dealing
+For reading and writing process memory you need to know an address and its offsets to the base address.
 * Those are found using a **Memory Reader** like _CheatEngine_
 
 The procedure then is as follows.
