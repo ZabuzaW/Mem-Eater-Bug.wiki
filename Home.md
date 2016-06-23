@@ -17,9 +17,10 @@
 * Interact with the process
 * Unhook from the process by using _unhookProcess()_
 
-For reading and writing process memory you need to know an address and its offsets to the base address. When dealing with dynamic addresses you need to know multiple offsets.
- * Those are found using a **Memory Reader** like _CheatEngine_
+For reading and writing process memory you need to know an address and its offsets to the base address. When dealing
+* Those are found using a **Memory Reader** like _CheatEngine_
 
+The procedure then is as follows.
 * Get the MemManipulator using _memEaterBug.getMemManipulator()_
 * Find the base address using _memManipulator.getBaseAddress()_
 * Add your base offset and find the your dynamic address using _memManipulator.findDynAddress(offsets, startingAddress)_
