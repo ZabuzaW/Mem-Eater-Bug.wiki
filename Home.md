@@ -27,7 +27,7 @@ The procedure then is as follows.
 * Then simply read or write using the provided methods, for example _memManipulator.readInt(dynamicAddress)_ or _memManipulator.writeInt(dynamicAddress, value)_
 
 # Remarks
-Mem-Eater-Bug only works on Windows operating systems as it uses the Windows API. It should easily handle 32-bit and 64-bit architectures, however there may be some issues when accessing 32-bit processes on 64-bit architectures. For proper execution one should use a 32-bit Java Runtime Environment in this case. It can be installed in parallel to an 64-bit JRE.
+Mem-Eater-Bug only works on Windows operating systems as it uses the Windows API. It should easily handle 32-bit and 64-bit architectures, however there may be some issues when accessing 32-bit processes on 64-bit architectures. For proper execution one should use a 32-bit Java Runtime Environment in this case. It can be installed in parallel to a 64-bit JRE.
 
 # Troubleshooting
 If you are unable to built the project, make sure you have loaded the JNA library correct.
