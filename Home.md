@@ -7,5 +7,6 @@
 
 ![SoliScorer]( http://i.imgur.com/SUocGxr.jpg)
 
-# Bla
-b
+# Troubleshooting
+If you are unable to built the project, make sure you have loaded the JNA library correct.
+* The library can be found in our folder _lib_. Make sure that both _jar-files_ are in the _build path_. Our **release candidates** usually already ensure this.
