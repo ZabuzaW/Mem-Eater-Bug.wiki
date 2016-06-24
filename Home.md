@@ -1,6 +1,6 @@
 # Getting started
 * Integrate **Mem-Eater-Bug** into your project.
-* Ensure the **JNA library** is correctly loaded to the APIs build path.
+* Ensure the **libraries** are correctly loaded to the APIs build path.
 * Create an instance of the API by using _new MemEaterBug(...)_
  * There are several ways to access a process, like the _exeFileName_ or a _windowName_.
  * Take a look into the example package for more hints on how to use Mem-Eater-Bug.
@@ -16,11 +16,11 @@
 * Unhook from the process by using _unhookProcess()_
 
 # Memory manipulation
-Mem-Eater-Bug is able to read from and write to the memory of a hooked process. An example can be found in  _examples/SoliScorer.java_.
+Mem-Eater-Bug is able to read from and write to the **memory of a hooked process**. An example can be found in  _examples/SoliScorer.java_.
 
 ![SoliScorer]( http://i.imgur.com/SUocGxr.jpg)
 
-For reading and writing process memory you need to know an address and its offsets to the base address.
+For reading and writing process memory you need to know an **address** and its **offsets** to the base address.
 * Those are found using a **Memory Reader** like _CheatEngine_
 
 The procedure then is as follows.
@@ -30,7 +30,7 @@ The procedure then is as follows.
 * Then simply read or write using the provided methods, for example _memManipulator.readInt(dynamicAddress)_ or _memManipulator.writeInt(dynamicAddress, value)_
 
 # Code Injection
-Mem-Eater-Bug is able to inject code into its hooked process, for example a _jar-_ or _dll-File_. Injected code shares the same heap as the target process as it gets loaded into the targets context at runtime. Thus it is able to also manipulate the targets code, for example hooking a custom subroutine to a method of the target. An example can be found in _examples/SpaceInvadersInjector.java_.
+Mem-Eater-Bug is able to **inject code** into its hooked process, for example a _jar-_ or _dll-File_. Injected code shares the same heap as the target process as it gets loaded into the targets context at runtime. Thus it is able to also **manipulate** the targets code, for example hooking a custom subroutine to a method of the target. An example can be found in _examples/SpaceInvadersInjector.java_.
 
 ![SpaceInvadersInjection]( http://i.imgur.com/BzD9DmL.jpg)
 
