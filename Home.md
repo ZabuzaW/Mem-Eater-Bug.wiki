@@ -32,6 +32,8 @@ The procedure then is as follows.
 # Code Injection
 Mem-Eater-Bug is able to inject code into its hooked process, for example a _jar-_ or _dll-File_. Injected code shares the same heap as the target process as it gets loaded into the targets context at runtime. Thus it is able to also manipulate the targets code, for example hooking a custom subroutine to a method of the target. An example can be found in _examples/SpaceInvadersInjector.java_.
 
+![SpaceInvadersInjection]( http://i.imgur.com/BzD9DmL.jpg)
+
 The procedure is as follows.
 * Get the Injector using _memEaterBug.getInjector()_
 * Inject your agent into the hooked process by using the provided methods, for example _injector.injectJarIntoJar(pathToAgent)_
