@@ -33,6 +33,6 @@ Mem-Eater-Bug only works on Windows operating systems as it uses the Windows API
 If you are unable to built the project, make sure you have loaded the JNA library correct.
 * The library can be found in our folder _lib_. Make sure that both _jar-files_ are in the _build path_.
 
-If you get **IllegalArgumentException** at construction of Mem-Eater-Bug, make sure that you are trying to access the process with the correct names, for example the correct _exeFileName_. You may check this using the TaskManager, a WindowSpy or similar tools.
+If you get **IllegalArgumentException** at construction of Mem-Eater-Bug, make sure that you are trying to access the process with the correct names, for example the correct _exeFileName_. You may check this using the _TaskManager_, a _WindowSpy_ or similar tools.
 
-When encountering **Win32Exceptions** the Windows API has thrown an Exception. Most of the time they are related to wrong file type conversions and wrong byte computations. Make sure that you have the correct addresses, offsets and are running on a JRE with the same architecture than the process you are interacting with.
+When encountering **Win32Exceptions** the Windows API has thrown an exception. Most of the time they are related to wrong file type conversions and wrong byte computations. Make sure that you have the correct addresses, offsets and are running on a JRE with the same architecture than the process you are interacting with.
