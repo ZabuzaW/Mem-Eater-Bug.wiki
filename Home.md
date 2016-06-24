@@ -3,9 +3,7 @@
 * Ensure the **JNA library** is correctly loaded to the APIs build path.
 * Create an instance of the API by using _new MemEaterBug(...)_
  * There are several ways to access a process, like the _exeFileName_ or a _windowName_.
- * Take a look into the example package, e.g. **SoliScorer.java**, for more hints on how to use Mem-Eater-Bug.
-
-![SoliScorer]( http://i.imgur.com/SUocGxr.jpg)
+ * Take a look into the example package for more hints on how to use Mem-Eater-Bug.
 
 # General procedure
 * Create an instance of a Mem-Eater-Bug that is linked to the process you are trying to interact with. There are several methods to find a process.
@@ -19,6 +17,8 @@
 
 # Memory manipulation
 Mem-Eater-Bug is able to read from and write to the memory of a hooked process. An example can be found in  _examples/SoliScorer.java_.
+
+![SoliScorer]( http://i.imgur.com/SUocGxr.jpg)
 
 For reading and writing process memory you need to know an address and its offsets to the base address.
 * Those are found using a **Memory Reader** like _CheatEngine_
