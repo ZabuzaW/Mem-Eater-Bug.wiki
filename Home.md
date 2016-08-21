@@ -49,6 +49,10 @@ The procedure is as follows.
 * Inject the _jar_ into the hooked process by _injector.injectJarIntoJar(pathToAgent, threadClassName)_
 * The _Injector_ calls the _agentmain-method_ of _Injection_. _Injection_ creates an instance of your _Thread_ object and _starts_ it.
 
+The mentioned example _res/examples/SpaceInvadersInjection.jar_ makes use of our _Injection-Class_. After injection, it adds an _Overlay-Panel_ to the **Swing-Game** _SpaceInvaders_. The overlay displays information about remaining aliens, which is not accessible by default. The routine makes the **private game value** accessible by using the _Reflection API_.
+
+![SpaceInvadersInjectionShowcase]( http://file1.npage.de/005000/36/bilder/spaceinvadersinjection_showcase.png)
+
 # Remarks
 Mem-Eater-Bug only works on Windows operating systems as it uses the Windows API. It should easily handle 32-bit and 64-bit architectures, however there may be some issues when accessing 32-bit processes on 64-bit architectures. For proper execution one should use a 32-bit Java Runtime Environment in this case. It can be installed in parallel to a 64-bit JRE.
 
