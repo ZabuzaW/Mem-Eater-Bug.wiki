@@ -26,7 +26,7 @@ For reading and writing process memory you need to know an **address** and its *
 The procedure then is as follows.
 * Get the MemManipulator using _memEaterBug.getMemManipulator()_
 * Find the base address using _memManipulator.getBaseAddress()_
-* Add your base offset and find the your dynamic address using _memManipulator.findDynAddress(offsets, startingAddress)_
+* Add your base offset and find your dynamic address using _memManipulator.findDynAddress(offsets, startingAddress)_
 * Then simply read or write using the provided methods, for example _memManipulator.readInt(dynamicAddress)_ or _memManipulator.writeInt(dynamicAddress, value)_
 
 # Code Injection
