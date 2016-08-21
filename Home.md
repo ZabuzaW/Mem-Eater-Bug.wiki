@@ -18,7 +18,7 @@
 # Memory manipulation
 Mem-Eater-Bug is able to read from and write to the **memory of a hooked process**. An example can be found in  _examples/SoliScorer.java_.
 
-![SoliScorer]( http://i.imgur.com/SUocGxr.jpg)
+![SoliScorer](http://i.imgur.com/SUocGxr.jpg)
 
 For reading and writing process memory you need to know an **address** and its **offsets** to the base address.
 * Those are found using a **Memory Reader** like _CheatEngine_
@@ -32,7 +32,7 @@ The procedure then is as follows.
 # Code Injection
 Mem-Eater-Bug is able to **inject code** into its hooked process, for example a _jar-_ or _dll-File_. Injected code shares the same heap as the target process as it gets loaded into the targets context at runtime. Thus it is able to also **manipulate** the targets code, for example hooking a custom subroutine to a method of the target. An example can be found in _examples/SpaceInvadersInjector.java_.
 
-![SpaceInvadersInjection]( http://i.imgur.com/BzD9DmL.jpg)
+![SpaceInvadersInjection](http://file1.npage.de/005000/36/bilder/spaceinvadersinjection_compact.png)
 
 The procedure is as follows.
 * Get the Injector using _memEaterBug.getInjector()_
@@ -51,7 +51,7 @@ The procedure is as follows.
 
 The mentioned example _res/examples/SpaceInvadersInjection.jar_ makes use of our _Injection-Class_. After injection, it adds an _Overlay-Panel_ to the **Swing-Game** _SpaceInvaders_. The overlay displays information about remaining aliens, which is not accessible by default. The routine makes the **private game value** accessible by using the _Reflection API_.
 
-![SpaceInvadersInjectionShowcase]( http://file1.npage.de/005000/36/bilder/spaceinvadersinjection_showcase.png)
+![SpaceInvadersInjectionShowcase](http://file1.npage.de/005000/36/bilder/spaceinvadersinjection_showcase.png)
 
 # Remarks
 Mem-Eater-Bug only works on Windows operating systems as it uses the Windows API. It should easily handle 32-bit and 64-bit architectures, however there may be some issues when accessing 32-bit processes on 64-bit architectures. For proper execution one should use a 32-bit Java Runtime Environment in this case. It can be installed in parallel to a 64-bit JRE.
