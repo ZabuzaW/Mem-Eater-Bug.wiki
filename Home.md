@@ -42,6 +42,13 @@ So all in all you need a **target process** to inject code into, for example a j
 
 If injecting a jar-File into a process, the jar must specify the _Agent-Class_ key in its manifest. This key points to a class that implements an _agentmain_-method. This method is the entry point for classes that are loaded at runtime by the _Injector_. An example jar-File can be seen in _res/examples/SpaceInvadersInjection.jar_ while the targeted process is _res/examples/SpaceInvaders.jar_, taken from [spaceinvaders-101-java](https://github.com/marcliberatore/spaceinvaders-101-java).
 
+At this point you can either specify your own _agentmain_-method or use our class _Injection_. This class is such an _Agent-Class_ and it is able to create an instance of a given custom _Thread_ object.
+The procedure is as follows.
+* Create a class which extends from _Thread_, its constructor will be called by _Injection_. If you also pass arguments then it will try to call a constructor which accepts a _String_.
+* Pack your custom _Thread_ and the _Injection-Class_ into a _jar_ and point the _Agent-Class_ key in its manifest to the _Injection-Class_.
+* Inject the _jar_ into the hooked process by _injector.injectJarIntoJar(pathToAgent, threadClassName)_
+* The _Injector_ calls the _agentmain-method_ of _Injection_. _Injection_ creates an instance of your _Thread_ object and _starts_ it.
+
 # Remarks
 Mem-Eater-Bug only works on Windows operating systems as it uses the Windows API. It should easily handle 32-bit and 64-bit architectures, however there may be some issues when accessing 32-bit processes on 64-bit architectures. For proper execution one should use a 32-bit Java Runtime Environment in this case. It can be installed in parallel to a 64-bit JRE.
 
