@@ -2,15 +2,15 @@
 * Integrate **Mem-Eater-Bug** into your project.
 * Ensure the **libraries** are correctly loaded to the APIs build path.
 * Create an instance of the API by using _new MemEaterBug(...)_
- * There are several ways to access a process, like the _exeFileName_ or a _windowName_.
- * Take a look into the example package for more hints on how to use Mem-Eater-Bug.
+    * There are several ways to access a process, like the _exeFileName_ or a _windowName_.
+    * Take a look into the example package for more hints on how to use Mem-Eater-Bug.
 
 # General procedure
 * Create an instance of a Mem-Eater-Bug that is linked to the process you are trying to interact with. There are several methods to find a process.
- * The process id
- * The name of the process exe-File
- * A window name of the process
- * The process window class name
+    * The process id
+    * The name of the process exe-File
+    * A window name of the process
+    * The process window class name
 * Hook up to the process by using _hookProcess()_
 * Interact with the process
 * Unhook from the process by using _unhookProcess()_
